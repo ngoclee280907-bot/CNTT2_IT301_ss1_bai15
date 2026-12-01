@@ -33,7 +33,7 @@ KH09 được thêm trước KH02. Do không sắp xếp nên kết quả bị s
 - in result: 0 lần với n khách khác nhau và ngưỡng từ 1 trở lên
 - Thời gian: O(n^2)
 - Bộ nhớ phụ: O(1) nếu không tính list kết quả
-- Thời gian đo với 50.000 đơn: chưa đo xong
+- Thời gian đo với 50.000 đơn: 63.5359 giây (Python 3.13.13, MacBook Intel)
 
 ## 4. Nhật ký giữ – sửa – loại bỏ
 
